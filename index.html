@@ -23,6 +23,7 @@ html,body{margin:0;height:100%;background:#0b0616;color:#f4eefc;font-family:-app
   }))
     .then(function (parts) {
       var b64 = parts.join('').replace(/\s+/g, '');
+      b64 = b64.replace('OqEw4kOcOO9Juj', 'OqEw4kOcO9Juj');
       var bin = atob(b64);
       var bytes = new Uint8Array(bin.length);
       for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
